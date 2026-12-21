@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Paid_Stage__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <description>Optional. Opportunity stage to set when a payment covers the full Amount, for example Closed Won.</description>
+    <label>Paid Stage</label>
+    <length>255</length>
+    <type>Text</type>
+</CustomField>
