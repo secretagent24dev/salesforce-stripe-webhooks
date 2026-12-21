@@ -1,0 +1,24 @@
+# Salesforce
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Node and build output
+node_modules/
+dist/
+
+# Pipeline output
+delta/
+code-analyzer.html
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.log
