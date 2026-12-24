@@ -2,6 +2,8 @@
 
 Show Stripe payments on Salesforce **Opportunities** in near real time: paid, failed, pending and refunded. Plain Apex, no middleware and no package to buy.
 
+**📖 Step-by-step guide:** [Stripe Webhooks in Salesforce Apex: Verified, Idempotent, In Order](https://secretagent24.com/stripe-webhooks-salesforce-apex)
+
 Included:
 
 - **`StripeWebhook`**: public endpoint that verifies the signature, publishes a platform event and answers Stripe right away.
@@ -97,5 +99,9 @@ MIT. See [LICENSE](LICENSE).
 ---
 
 Built by **[Secret Agent 24](https://secretagent24.com)**: Salesforce consulting, Agentforce and AI integrations.
+
+- 📖 Guide: [Stripe Webhooks in Salesforce Apex: Verified, Idempotent, In Order](https://secretagent24.com/stripe-webhooks-salesforce-apex)
+- 🛠️ Need this built for your org? [Salesforce Apex & LWC development](https://secretagent24.com/salesforce-apex-lwc-development)
+- 📚 More: [all Salesforce guides](https://secretagent24.com/guides)
 
 *Salesforce and Apex are trademarks of Salesforce, Inc. Stripe is a trademark of Stripe, Inc. This project is independent and not affiliated with these companies.*
